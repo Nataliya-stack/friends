@@ -1,0 +1,22 @@
+.header, .image-container, .btn {
+    display: flex;
+    justify-content: center
+}
+
+body {
+    background: #7B542F;
+}
+
+h1, h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 40px;
+    color: #FFCF71;
+}
+
+#one, #two {
+    padding: 20px;
+    background: black;
+    color: #FFCF71;
+    font-family: "DM Serif Display", serif;
+    font-size: 20px;
+}
